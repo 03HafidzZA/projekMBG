@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform MBG - Makan Bergizi Gratis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>🍽️ MBG Platform</h1>
+                <p>Makan Bergizi Gratis</p>
+            </div>
+            <nav class="nav">
+                <a href="#beranda">Beranda</a>
+                <a href="#ambil-makanan">Ambil Makanan</a>
+                <a href="#riwayat">Riwayat</a>
+                <a href="#profil">Profil</a>
+            </nav>
+        </header>
+
+        <!-- Color Picker Section -->
+        <div class="color-picker-section">
+            <h3>🎨 Pilih Tema Warna</h3>
+            <div class="color-controls">
+                <div class="color-input-group">
+                    <label>Warna Utama:</label>
+                    <input type="color" id="primaryColor" value="#4CAF50">
+                </div>
+                <div class="color-input-group">
+                    <label>Warna Sekunder:</label>
+                    <input type="color" id="secondaryColor" value="#2196F3">
+                </div>
+                <div class="color-input-group">
+                    <label>Warna Aksen:</label>
+                    <input type="color" id="accentColor" value="#FF9800">
+                </div>
+                <button id="resetColors" class="btn-reset">Reset Warna</button>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Stats -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-info">
+                        <h3>Total Pengambilan</h3>
+                        <p class="stat-number">1,234</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <h3>Hari Ini</h3>
+                        <p class="stat-number">45</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <h3>Pengguna Aktif</h3>
+                        <p class="stat-number">892</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Form Pengambilan Makanan -->
+            <section class="form-section">
+                <h2>📝 Form Pengambilan Makanan</h2>
+                <form id="mbgForm" class="mbg-form">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kelas">Kelas</label>
+                        <input type="text" id="kelas" name="kelas" required placeholder="Contoh: 5A, 6B">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lokasi">Lokasi Pengambilan</label>
+                        <select id="lokasi" name="lokasi" required>
+                            <option value="">Pilih Lokasi</option>
+                            <option value="smk-telkom-malang">SMK Telkom Malang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="waktu">Waktu Pengambilan</label>
+                        <select id="waktu" name="waktu" required>
+                            <option value="">Pilih Waktu</option>
+                            <option value="pagi">Pagi (07:00 - 09:00)</option>
+                            <option value="siang">Siang (11:00 - 13:00)</option>
+                            <option value="sore">Sore (16:00 - 18:00)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah Porsi</label>
+                        <input type="number" id="jumlah" name="jumlah" min="1" max="5" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="catatan">Catatan (Opsional)</label>
+                        <textarea id="catatan" name="catatan" rows="3" placeholder="Alergi makanan atau catatan khusus"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Ajukan Pengambilan</button>
+                </form>
+            </section>
+
+            <!-- Form Pengembalian Makanan -->
+            <section class="form-section">
+                <h2>🔄 Form Pengembalian Makanan</h2>
+                <form id="pengembalianForm" class="mbg-form">
+                    <div class="form-group">
+                        <label for="nama_kembali">Nama Lengkap</label>
+                        <input type="text" id="nama_kembali" name="nama_kembali" required placeholder="Masukkan nama lengkap">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kelas_kembali">Kelas</label>
+                        <input type="text" id="kelas_kembali" name="kelas_kembali" required placeholder="Contoh: 5A, 6B">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lokasi_kembali">Lokasi Pengembalian</label>
+                        <select id="lokasi_kembali" name="lokasi_kembali" required>
+                            <option value="">Pilih Lokasi</option>
+                            <option value="smk-telkom-malang">SMK Telkom Malang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="waktu_kembali">Waktu Pengembalian</label>
+                        <select id="waktu_kembali" name="waktu_kembali" required>
+                            <option value="">Pilih Waktu</option>
+                            <option value="pagi">Pagi (07:00 - 09:00)</option>
+                            <option value="siang">Siang (11:00 - 13:00)</option>
+                            <option value="sore">Sore (16:00 - 18:00)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kondisi">Kondisi Wadah</label>
+                        <select id="kondisi" name="kondisi" required>
+                            <option value="Baik">Baik</option>
+                            <option value="Rusak Ringan">Rusak Ringan</option>
+                            <option value="Rusak Berat">Rusak Berat</option>
+                            <option value="Hilang">Hilang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="catatan_kembali">Catatan (Opsional)</label>
+                        <textarea id="catatan_kembali" name="catatan_kembali" rows="3" placeholder="Catatan pengembalian"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pengembalian</button>
+                </form>
+            </section>
+
+            <!-- Riwayat Pengambilan -->
+            <section class="history-section">
+                <h2>📋 Riwayat Pengambilan</h2>
+                <div class="history-list" id="historyList">
+                    <div class="history-item">
+                        <div class="history-header">
+                            <span class="history-date">4 Mei 2026</span>
+                            <span class="status-badge status-selesai">Selesai</span>
+                        </div>
+                        <div class="history-body">
+                            <p><strong>Nama:</strong> Test User</p>
+                            <p><strong>Kelas:</strong> 5A</p>
+                            <p><strong>Lokasi:</strong> SD Negeri 1 Jakarta</p>
+                            <p><strong>Waktu:</strong> Siang (11:00 - 13:00)</p>
+                            <p><strong>Porsi:</strong> 2</p>
+                        </div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="history-header">
+                            <span class="history-date">3 Mei 2026</span>
+                            <span class="status-badge status-selesai">Selesai</span>
+                        </div>
+                        <div class="history-body">
+                            <p><strong>Nama:</strong> Budi Santoso</p>
+                            <p><strong>Kelas:</strong> 6B</p>
+                            <p><strong>Lokasi:</strong> Puskesmas Kelapa Gading</p>
+                            <p><strong>Waktu:</strong> Pagi (07:00 - 09:00)</p>
+                            <p><strong>Porsi:</strong> 1</p>
+                        </div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="history-header">
+                            <span class="history-date">2 Mei 2026</span>
+                            <span class="status-badge status-pending">Menunggu</span>
+                        </div>
+                        <div class="history-body">
+                            <p><strong>Nama:</strong> Siti Aminah</p>
+                            <p><strong>Kelas:</strong> 4C</p>
+                            <p><strong>Lokasi:</strong> Kantor Kelurahan Menteng</p>
+                            <p><strong>Waktu:</strong> Sore (16:00 - 18:00)</p>
+                            <p><strong>Porsi:</strong> 3</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Platform MBG - Makan Bergizi Gratis. Semua hak dilindungi.</p>
+        </footer>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Mengirim data...</p>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="google-sheets.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
